@@ -1,0 +1,13 @@
+{
+  "packId": "cmoniq-core",
+  "packSlug": "core",
+  "packName": "Cmoniq Core",
+  "packTools": [
+    "rattorney",
+    "rizzstructions"
+  ],
+  "registryPathSegments": [
+    "cmoniq",
+    "cmoniq-tools.json"
+  ]
+}

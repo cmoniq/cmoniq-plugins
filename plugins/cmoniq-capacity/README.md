@@ -30,10 +30,12 @@ npx skills add cmoniq/cmoniq-plugins --skill cmoniq-capacity
 - **`squirrelevant`** (`@cmoniq/cmoniq-squirrelevant`): Cache-aware context pruning proxy
 - **`quotapus`** (`@cmoniq/cmoniq-quotapus`): Use every drop of your AI subscription room
 
-## Zero Bundled MCP Overhead (Guided Additive Setup)
+## Strategy 1 Onboarding (0 Bundled MCP Servers)
 
 This pack intentionally ships **0 bundled MCP servers**.
-After installing, invoke the `cmoniq-capacity` skill so your agent runs the real additive CLI setup (`npm install -g` -> `init --yes` -> `doctor --json`) cleanly with zero tool-context bloat.
+- **Read-only self-silencing `SessionStart` hook:** checks your local Cmoniq tools registry in `<20 ms` and drops to `{}` (0 tokens) once `squirrelevant` and `quotapus` are installed (mute anytime with `CMONIQ_NO_ONBOARDING_HINT=1`).
+- **Slash commands:** `/setup`, `/status`, `/update`, and `/uninstall` delegate cleanly to `wotter` / `cmoniq` (`wotter plan install capacity` -> `wotter apply`).
+- **Optional singleton `wotter mcp`:** add `io.github.cmoniq/wotter` once globally for 5-tool plan/apply/update management with zero per-pack MCP bloat.
 
 ## Which Cmoniq pack do I need?
 
@@ -45,7 +47,7 @@ Every pack is free, local, `Apache-2.0`, ships **0 bundled MCP servers**, and ma
 | `cmoniq-alignment` | Tie every coding-agent change back to specs, code, and test evidence | `rattorney`, `rizzstructions`, `reqcoon` |
 | **`cmoniq-capacity` (this pack)** | Stretch AI subscription limits with context pruning & live quota visibility | `squirrelevant`, `quotapus` |
 | `cmoniq-diagnosis` | Explain why a coding-agent run failed in seconds via read-only traces | `tracehound`, `rattorney` |
-| `cmoniq-full` | All 8 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal` |
+| `cmoniq-full` | All 9 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal`, `wotter` |
 | `cmoniq-discover` | Not sure yet? Read-only chooser that picks the smallest Cmoniq pack | Read-only chooser |
 
 ## Honest Limits & Privacy

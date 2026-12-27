@@ -1,0 +1,12 @@
+{
+  "cmoniq-diagnosis-onboarding": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./scripts/session-start-onboarding.mjs --ide antigravity",
+        "timeout": 5
+      }
+    ]
+  }
+}

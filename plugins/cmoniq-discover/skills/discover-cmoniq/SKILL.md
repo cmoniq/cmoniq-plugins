@@ -24,7 +24,7 @@ When starting fresh, recommend **`cmoniq-core`** (`rattorney` + `rizzstructions`
 | `cmoniq-alignment` | `rattorney` + `rizzstructions` + `reqcoon` | Tie every coding-agent change back to specs, code, and test evidence |
 | `cmoniq-capacity` | `squirrelevant` + `quotapus` | Stretch AI subscription limits with context pruning & live quota visibility |
 | `cmoniq-diagnosis` | `tracehound` + `rattorney` | Explain why a coding-agent run failed in seconds via read-only traces |
-| `cmoniq-full` | `rattorney` + `rizzstructions` + `reqcoon` + `squirrelevant` + `quotapus` + `tracehound` + `reqflect` + `converseal` | All 8 free local Apache-2.0 Cmoniq CLIs in one complete pack |
+| `cmoniq-full` | `rattorney` + `rizzstructions` + `reqcoon` + `squirrelevant` + `quotapus` + `tracehound` + `reqflect` + `converseal` + `wotter` | All 9 free local Apache-2.0 Cmoniq CLIs in one complete pack |
 
 ## Problem-to-Tool Routing
 
@@ -37,7 +37,7 @@ When starting fresh, recommend **`cmoniq-core`** (`rattorney` + `rizzstructions`
 | A run failed and I can’t tell why. | `tracehound`, `rattorney` |
 | Can I verify a coding fixture offline? | `benchhound` |
 
-## Published Free CLIs (8 packages, Apache-2.0)
+## Published Free CLIs (9 packages, Apache-2.0)
 
 | Tool | npm Package | Purpose |
 | :--- | :--- | :--- |
@@ -49,6 +49,7 @@ When starting fresh, recommend **`cmoniq-core`** (`rattorney` + `rizzstructions`
 | `reqflect` | `@cmoniq/cmoniq-reqflect` | In-context requirement lookup, human review, and proposal handoff |
 | `quotapus` | `@cmoniq/cmoniq-quotapus` | Use every drop of your AI subscription room |
 | `converseal` | `@cmoniq/cmoniq-converseal` | One sealed window for two people and their coding agents |
+| `wotter` | `@cmoniq/cmoniq-wotter` | Local control plane, installer, and version updater for Cmoniq packs and services |
 
 ## Preview Tools (Coming Soon — Do Not Install)
 

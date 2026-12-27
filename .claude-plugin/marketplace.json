@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Modular free Cmoniq packs for coding agents — install only the pack you need.",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "pluginRoot": "./plugins"
   },
   "plugins": [
@@ -14,7 +14,7 @@
       "name": "cmoniq-core",
       "source": "./plugins/cmoniq-core",
       "description": "Start here: keep your coding agent on the task you gave it with request contracts and phase-paced rules (rattorney + rizzstructions).",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Cmoniq",
         "email": "simon@cmoniq.eu"
@@ -45,7 +45,7 @@
       "name": "cmoniq-alignment",
       "source": "./plugins/cmoniq-alignment",
       "description": "Tie every coding-agent change back to written specs, code, and test evidence (rattorney + rizzstructions + reqcoon).",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Cmoniq",
         "email": "simon@cmoniq.eu"
@@ -77,7 +77,7 @@
       "name": "cmoniq-capacity",
       "source": "./plugins/cmoniq-capacity",
       "description": "Do more before AI subscription limits hit: cache-aware context pruning and live quota tracking (squirrelevant + quotapus).",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Cmoniq",
         "email": "simon@cmoniq.eu"
@@ -108,7 +108,7 @@
       "name": "cmoniq-diagnosis",
       "source": "./plugins/cmoniq-diagnosis",
       "description": "Explain why a coding-agent run failed in seconds with read-only cross-tool timelines (tracehound + rattorney).",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Cmoniq",
         "email": "simon@cmoniq.eu"
@@ -138,8 +138,8 @@
     {
       "name": "cmoniq-full",
       "source": "./plugins/cmoniq-full",
-      "description": "All 8 free, local Apache-2.0 Cmoniq coding-agent CLIs in one pack — still removable one command at a time.",
-      "version": "0.1.0",
+      "description": "All 9 free, local Apache-2.0 Cmoniq coding-agent CLIs in one pack — still removable one command at a time.",
+      "version": "0.2.0",
       "author": {
         "name": "Cmoniq",
         "email": "simon@cmoniq.eu"
@@ -166,6 +166,7 @@
         "tracehound",
         "reqflect",
         "converseal",
+        "wotter",
         "skills",
         "full-suite",
         "apache-2.0"
@@ -175,7 +176,7 @@
       "name": "cmoniq-discover",
       "source": "./plugins/cmoniq-discover",
       "description": "Read-only chooser: match your coding-agent problem to the smallest free local Cmoniq pack before installing anything.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Cmoniq",
         "email": "simon@cmoniq.eu"

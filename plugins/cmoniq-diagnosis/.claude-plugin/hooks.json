@@ -1,0 +1,16 @@
+{
+  "description": "Read-only self-silencing onboarding check for Cmoniq Diagnosis (silent once installed or snoozed)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/session-start-onboarding.mjs\" --ide claude-code",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

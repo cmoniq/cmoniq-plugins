@@ -1,7 +1,7 @@
 {
   "name": "cmoniq-diagnosis",
   "displayName": "Cmoniq Diagnosis",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Explain why a coding-agent run failed in seconds with read-only cross-tool timelines (tracehound + rattorney).",
   "logo": "assets/icon.png",
   "author": {

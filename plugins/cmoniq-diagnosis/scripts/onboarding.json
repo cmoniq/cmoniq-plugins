@@ -1,0 +1,13 @@
+{
+  "packId": "cmoniq-diagnosis",
+  "packSlug": "diagnosis",
+  "packName": "Cmoniq Diagnosis",
+  "packTools": [
+    "tracehound",
+    "rattorney"
+  ],
+  "registryPathSegments": [
+    "cmoniq",
+    "cmoniq-tools.json"
+  ]
+}

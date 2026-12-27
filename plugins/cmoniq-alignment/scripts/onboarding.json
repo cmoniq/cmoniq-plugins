@@ -1,0 +1,14 @@
+{
+  "packId": "cmoniq-alignment",
+  "packSlug": "alignment",
+  "packName": "Cmoniq Alignment",
+  "packTools": [
+    "rattorney",
+    "rizzstructions",
+    "reqcoon"
+  ],
+  "registryPathSegments": [
+    "cmoniq",
+    "cmoniq-tools.json"
+  ]
+}

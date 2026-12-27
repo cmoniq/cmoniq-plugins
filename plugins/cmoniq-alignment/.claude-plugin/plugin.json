@@ -1,6 +1,6 @@
 {
   "name": "cmoniq-alignment",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Tie every coding-agent change back to written specs, code, and test evidence (rattorney + rizzstructions + reqcoon).",
   "icon": "./assets/icon.png",
   "author": {
@@ -30,5 +30,6 @@
     "traceability",
     "spec-driven-development"
   ],
-  "commands": []
+  "commands": "./.claude-plugin/commands",
+  "hooks": "./.claude-plugin/hooks.json"
 }

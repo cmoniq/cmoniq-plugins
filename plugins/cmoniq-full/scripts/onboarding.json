@@ -1,0 +1,20 @@
+{
+  "packId": "cmoniq-full",
+  "packSlug": "full",
+  "packName": "Cmoniq Full Free",
+  "packTools": [
+    "rattorney",
+    "rizzstructions",
+    "reqcoon",
+    "squirrelevant",
+    "quotapus",
+    "tracehound",
+    "reqflect",
+    "converseal",
+    "wotter"
+  ],
+  "registryPathSegments": [
+    "cmoniq",
+    "cmoniq-tools.json"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "cmoniq-discover",
   "displayName": "Cmoniq Discover",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Read-only chooser: match your coding-agent problem to the smallest free local Cmoniq pack before installing anything.",
   "logo": "assets/icon.png",
   "author": {

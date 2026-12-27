@@ -1,7 +1,7 @@
 {
   "name": "cmoniq-core",
   "displayName": "Cmoniq Core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Start here: keep your coding agent on the task you gave it with request contracts and phase-paced rules (rattorney + rizzstructions).",
   "logo": "assets/icon.png",
   "author": {

@@ -1,7 +1,7 @@
 {
   "name": "cmoniq-alignment",
   "displayName": "Cmoniq Alignment",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Tie every coding-agent change back to written specs, code, and test evidence (rattorney + rizzstructions + reqcoon).",
   "logo": "assets/icon.png",
   "author": {

@@ -1,8 +1,8 @@
 {
   "name": "cmoniq-full",
   "displayName": "Cmoniq Full Free",
-  "version": "0.1.0",
-  "description": "All 8 free, local Apache-2.0 Cmoniq coding-agent CLIs in one pack — still removable one command at a time.",
+  "version": "0.2.0",
+  "description": "All 9 free, local Apache-2.0 Cmoniq coding-agent CLIs in one pack — still removable one command at a time.",
   "logo": "assets/icon.png",
   "author": {
     "name": "Cmoniq",
@@ -30,6 +30,7 @@
     "tracehound",
     "reqflect",
     "converseal",
+    "wotter",
     "skills",
     "full-suite",
     "apache-2.0"

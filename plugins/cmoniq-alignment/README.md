@@ -31,10 +31,12 @@ npx skills add cmoniq/cmoniq-plugins --skill cmoniq-alignment
 - **`rizzstructions`** (`@cmoniq/cmoniq-rizzstructions`): Just-in-time agent instructions, playbooks, and craft domains
 - **`reqcoon`** (`@cmoniq/cmoniq-reqcoon`): Local-first requirement traceability and drift detection
 
-## Zero Bundled MCP Overhead (Guided Additive Setup)
+## Strategy 1 Onboarding (0 Bundled MCP Servers)
 
 This pack intentionally ships **0 bundled MCP servers**.
-After installing, invoke the `cmoniq-alignment` skill so your agent runs the real additive CLI setup (`npm install -g` -> `init --yes` -> `doctor --json`) and optionally wires canonical MCP entries once via `rattorney ide mcp plan` / `wire` — avoiding passive unhooked tools before `init` and duplicate MCP servers afterward.
+- **Read-only self-silencing `SessionStart` hook:** checks your local Cmoniq tools registry in `<20 ms` and drops to `{}` (0 tokens) once `rattorney`, `rizzstructions`, and `reqcoon` are installed (mute anytime with `CMONIQ_NO_ONBOARDING_HINT=1`).
+- **Slash commands:** `/setup`, `/status`, `/update`, and `/uninstall` delegate cleanly to `wotter` / `cmoniq` (`wotter plan install alignment` -> `wotter apply`).
+- **Canonical MCP wiring (opt-in):** wire global tool MCPs and optional singleton `wotter mcp` (`io.github.cmoniq/wotter`) once after approval — avoiding passive unhooked tools before setup and duplicate MCP servers afterward.
 
 ## Which Cmoniq pack do I need?
 
@@ -46,7 +48,7 @@ Every pack is free, local, `Apache-2.0`, ships **0 bundled MCP servers**, and ma
 | **`cmoniq-alignment` (this pack)** | Tie every coding-agent change back to specs, code, and test evidence | `rattorney`, `rizzstructions`, `reqcoon` |
 | `cmoniq-capacity` | Stretch AI subscription limits with context pruning & live quota visibility | `squirrelevant`, `quotapus` |
 | `cmoniq-diagnosis` | Explain why a coding-agent run failed in seconds via read-only traces | `tracehound`, `rattorney` |
-| `cmoniq-full` | All 8 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal` |
+| `cmoniq-full` | All 9 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal`, `wotter` |
 | `cmoniq-discover` | Not sure yet? Read-only chooser that picks the smallest Cmoniq pack | Read-only chooser |
 
 ## Honest Limits & Privacy

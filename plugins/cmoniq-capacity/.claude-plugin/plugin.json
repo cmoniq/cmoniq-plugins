@@ -1,6 +1,6 @@
 {
   "name": "cmoniq-capacity",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Do more before AI subscription limits hit: cache-aware context pruning and live quota tracking (squirrelevant + quotapus).",
   "icon": "./assets/icon.png",
   "author": {
@@ -29,5 +29,6 @@
     "prompt-caching",
     "token-quota"
   ],
-  "commands": []
+  "commands": "./.claude-plugin/commands",
+  "hooks": "./.claude-plugin/hooks.json"
 }

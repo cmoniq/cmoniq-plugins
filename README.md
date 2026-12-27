@@ -5,9 +5,13 @@
 
 Cmoniq’s core CLIs are free, local, open source tools. They keep your coding agent on the task you gave it and show you what it checked. Works additively with Claude Code, OpenCode, Antigravity, and Codex under `Apache-2.0` open source — modular by pack so you install only the guided setup skill you need.
 
-## Why 0 Bundled MCP Servers?
+## Why 0 Bundled MCP Servers? (Strategy 1 `wotter` Onboarding)
 
-Working Cmoniq combines **IDE lifecycle hooks**, local stores, optional daemons, and canonical MCP wiring managed once by `<tool> init --yes` and `<tool> ide mcp wire`. Shipping raw tool MCP configs inside a marketplace plugin would expose passive tools without hooks before `init` and create duplicate MCP servers after `init`. Each pack plugin therefore ships a pure guided-setup skill with **zero MCP overhead** — and removing the plugin after setup leaves your installation untouched.
+Working Cmoniq combines **IDE lifecycle hooks**, local stores, optional daemons, and canonical MCP wiring. Shipping raw tool MCP configs inside a marketplace plugin would expose passive tools without hooks before `init` and create duplicate MCP servers after `init`. Each installable pack therefore bundles **0 MCP servers** and ships:
+
+- **Read-only self-silencing `SessionStart` hook** (`hooks.json` + `.claude-plugin/hooks.json`): checks your local Cmoniq tools registry in `<20 ms`, prompts guided setup only while pack tools are missing, and emits `{}` (**0 tokens**) once installed or snoozed.
+- **Slash commands** (`/setup`, `/status`, `/update`, `/uninstall`) and a guided pack skill delegating to **`wotter` / `cmoniq`** (`@cmoniq/cmoniq-wotter`) for previewable `plan` -> `apply` installs, health checks, updates, and clean undo.
+- **Optional singleton `wotter mcp`** (`io.github.cmoniq/wotter`): wire once globally via `ide-adapter` or MCP registries for native 5-tool control-plane access without duplicating servers across packs.
 
 ## Which Cmoniq pack do I need?
 
@@ -19,7 +23,7 @@ Every pack is free, local, `Apache-2.0`, ships **0 bundled MCP servers**, and ma
 | `cmoniq-alignment` | Tie every coding-agent change back to specs, code, and test evidence | `rattorney`, `rizzstructions`, `reqcoon` |
 | `cmoniq-capacity` | Stretch AI subscription limits with context pruning & live quota visibility | `squirrelevant`, `quotapus` |
 | `cmoniq-diagnosis` | Explain why a coding-agent run failed in seconds via read-only traces | `tracehound`, `rattorney` |
-| `cmoniq-full` | All 8 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal` |
+| `cmoniq-full` | All 9 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal`, `wotter` |
 | `cmoniq-discover` | Not sure yet? Read-only chooser that picks the smallest Cmoniq pack | Read-only chooser |
 
 ## Quick Install

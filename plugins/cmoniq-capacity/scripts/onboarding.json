@@ -1,0 +1,13 @@
+{
+  "packId": "cmoniq-capacity",
+  "packSlug": "capacity",
+  "packName": "Cmoniq Quota Efficiency",
+  "packTools": [
+    "squirrelevant",
+    "quotapus"
+  ],
+  "registryPathSegments": [
+    "cmoniq",
+    "cmoniq-tools.json"
+  ]
+}
