@@ -1,0 +1,35 @@
+{
+  "name": "cmoniq-align",
+  "version": "0.1.0",
+  "description": "Tie every coding-agent change back to written specs, code, and test evidence (rattorney + rizzstructions + reqcoon).",
+  "icon": "./assets/icon.png",
+  "author": {
+    "name": "Cmoniq",
+    "email": "simon@cmoniq.eu",
+    "url": "https://cmoniq.eu"
+  },
+  "homepage": "https://cmoniq.eu/#setup",
+  "repository": "https://github.com/cmoniq/cmoniq-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "cmoniq",
+    "ai-coding-agents",
+    "developer-tools",
+    "local-first",
+    "cli",
+    "typescript",
+    "claude-code",
+    "antigravity",
+    "opencode",
+    "codex",
+    "rattorney",
+    "rizzstructions",
+    "reqcoon",
+    "mcp",
+    "requirements",
+    "traceability",
+    "spec-driven-development"
+  ],
+  "commands": [],
+  "mcpServers": "./mcp_config.json"
+}

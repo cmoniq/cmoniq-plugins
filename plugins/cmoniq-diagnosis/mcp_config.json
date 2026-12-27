@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rattorney": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cmoniq/cmoniq-rattorney",
+        "mcp"
+      ]
+    }
+  }
+}

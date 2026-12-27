@@ -1,0 +1,32 @@
+{
+  "name": "cmoniq-core",
+  "displayName": "Cmoniq Core",
+  "version": "0.1.0",
+  "description": "Start here: keep your coding agent on the task you gave it with request contracts and phase-paced rules (rattorney + rizzstructions).",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Cmoniq",
+    "url": "https://cmoniq.eu"
+  },
+  "homepage": "https://cmoniq.eu/#setup",
+  "repository": "https://github.com/cmoniq/cmoniq-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "cmoniq",
+    "ai-coding-agents",
+    "developer-tools",
+    "local-first",
+    "cli",
+    "typescript",
+    "claude-code",
+    "antigravity",
+    "opencode",
+    "codex",
+    "rattorney",
+    "rizzstructions",
+    "mcp",
+    "request-contracts",
+    "agent-rules",
+    "starter-pack"
+  ]
+}

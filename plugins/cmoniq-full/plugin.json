@@ -1,0 +1,37 @@
+{
+  "name": "cmoniq-full",
+  "displayName": "Cmoniq Full Free",
+  "version": "0.1.0",
+  "description": "All 8 free, local Apache-2.0 Cmoniq coding-agent CLIs in one pack — still removable one command at a time.",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Cmoniq",
+    "url": "https://cmoniq.eu"
+  },
+  "homepage": "https://cmoniq.eu/#setup",
+  "repository": "https://github.com/cmoniq/cmoniq-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "cmoniq",
+    "ai-coding-agents",
+    "developer-tools",
+    "local-first",
+    "cli",
+    "typescript",
+    "claude-code",
+    "antigravity",
+    "opencode",
+    "codex",
+    "rattorney",
+    "rizzstructions",
+    "reqcoon",
+    "squirrelevant",
+    "quotapus",
+    "tracehound",
+    "reqflect",
+    "converseal",
+    "mcp",
+    "full-suite",
+    "apache-2.0"
+  ]
+}

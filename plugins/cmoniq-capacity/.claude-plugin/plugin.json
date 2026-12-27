@@ -1,0 +1,32 @@
+{
+  "name": "cmoniq-capacity",
+  "version": "0.1.0",
+  "description": "Do more before AI subscription limits hit: cache-aware context pruning and live quota tracking (squirrelevant + quotapus).",
+  "icon": "./assets/icon.png",
+  "author": {
+    "name": "Cmoniq",
+    "email": "simon@cmoniq.eu",
+    "url": "https://cmoniq.eu"
+  },
+  "homepage": "https://cmoniq.eu/#setup",
+  "repository": "https://github.com/cmoniq/cmoniq-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "cmoniq",
+    "ai-coding-agents",
+    "developer-tools",
+    "local-first",
+    "cli",
+    "typescript",
+    "claude-code",
+    "antigravity",
+    "opencode",
+    "codex",
+    "squirrelevant",
+    "quotapus",
+    "context-pruning",
+    "prompt-caching",
+    "token-quota"
+  ],
+  "commands": []
+}

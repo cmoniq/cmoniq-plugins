@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "rattorney": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cmoniq/cmoniq-rattorney",
+        "mcp"
+      ]
+    },
+    "rizzstructions": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cmoniq/cmoniq-rizzstructions",
+        "mcp"
+      ]
+    },
+    "reqcoon": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cmoniq/cmoniq-reqcoon",
+        "mcp",
+        "--readonly"
+      ]
+    }
+  }
+}

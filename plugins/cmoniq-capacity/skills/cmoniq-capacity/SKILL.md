@@ -1,0 +1,50 @@
+---
+name: cmoniq-capacity
+description: Install, verify, or uninstall the Cmoniq Quota Efficiency pack (squirrelevant + quotapus) for cache-aware context pruning and local quota tracking.
+license: Apache-2.0
+---
+
+# Cmoniq Quota Efficiency
+
+Prune repeated file reads from long chats with lossless recall by ID, while tracking your 5-hour and weekly subscription room live through one local gateway.
+
+## Safety Invariants
+
+- **Works with the setup you have:** Keep using Claude Code, OpenCode, Antigravity, or Codex. Tools wire in additively and back up any routed config before changing it.
+- **Easy to keep up to date:** Verify every tool locally with doctor --json or check, and update via npm when you’re ready — zero hand-edited config sprawl.
+- **One command removes it:** Run `<tool>` uninstall to restore editor wiring and hooks, or npm uninstall -g for standalone CLIs. Your local data stays on disk.
+- **Prerequisite:** Verify `node --version` is **Node.js >= 22** before installing.
+- **Preview first:** Run `<tool> init --json` without `--yes` when the developer wants to inspect planned writes first.
+- **Never pass `--purge` or `--force`** unless the developer explicitly asks to remove local data or overwrite an existing playbook.
+- **Read-only verification:** Use `--json` diagnostics to inspect health without mutating files.
+
+## 1. Install & Initialize
+
+```bash
+node --version
+npm install -g @cmoniq/cmoniq-squirrelevant @cmoniq/cmoniq-quotapus
+squirrelevant init --yes --json
+```
+
+## 2. Verify (Read-Only)
+
+```bash
+squirrelevant check --json && squirrelevant doctor --json
+quotapus --version && quotapus check && quotapus limits --json
+```
+
+## 3. Clean Undo
+
+```bash
+quotapus uninstall
+squirrelevant uninstall
+```
+
+## Pack Tool Reference
+
+| Tool | npm Package | Read-only verify | Clean undo |
+| :--- | :--- | :--- | :--- |
+| `squirrelevant` | `@cmoniq/cmoniq-squirrelevant` | `squirrelevant check --json && squirrelevant doctor --json` | `squirrelevant uninstall` |
+| `quotapus` | `@cmoniq/cmoniq-quotapus` | `quotapus --version && quotapus check && quotapus limits --json` | `quotapus uninstall` |
+
+Install contract: `https://cmoniq.eu/install/bundle-capacity.md` · Full pack guide: `https://cmoniq.eu/#setup`.
