@@ -24,6 +24,7 @@
     "codex",
     "squirrelevant",
     "quotapus",
+    "skills",
     "context-pruning",
     "prompt-caching",
     "token-quota"

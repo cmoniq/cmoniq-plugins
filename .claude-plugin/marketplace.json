@@ -35,15 +35,15 @@
         "codex",
         "rattorney",
         "rizzstructions",
-        "mcp",
+        "skills",
         "request-contracts",
         "agent-rules",
         "starter-pack"
       ]
     },
     {
-      "name": "cmoniq-align",
-      "source": "./plugins/cmoniq-align",
+      "name": "cmoniq-alignment",
+      "source": "./plugins/cmoniq-alignment",
       "description": "Tie every coding-agent change back to written specs, code, and test evidence (rattorney + rizzstructions + reqcoon).",
       "version": "0.1.0",
       "author": {
@@ -67,7 +67,7 @@
         "rattorney",
         "rizzstructions",
         "reqcoon",
-        "mcp",
+        "skills",
         "requirements",
         "traceability",
         "spec-driven-development"
@@ -98,6 +98,7 @@
         "codex",
         "squirrelevant",
         "quotapus",
+        "skills",
         "context-pruning",
         "prompt-caching",
         "token-quota"
@@ -128,7 +129,7 @@
         "codex",
         "tracehound",
         "rattorney",
-        "mcp",
+        "skills",
         "observability",
         "session-traces",
         "debugging"
@@ -165,7 +166,7 @@
         "tracehound",
         "reqflect",
         "converseal",
-        "mcp",
+        "skills",
         "full-suite",
         "apache-2.0"
       ]

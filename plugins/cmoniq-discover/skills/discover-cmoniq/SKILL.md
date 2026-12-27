@@ -21,7 +21,7 @@ When starting fresh, recommend **`cmoniq-core`** (`rattorney` + `rizzstructions`
 | Pack plugin | Included CLIs | Solves |
 | :--- | :--- | :--- |
 | `cmoniq-core` | `rattorney` + `rizzstructions` | Start here: keep your coding agent on task with request contracts & paced rules |
-| `cmoniq-align` | `rattorney` + `rizzstructions` + `reqcoon` | Tie every coding-agent change back to specs, code, and test evidence |
+| `cmoniq-alignment` | `rattorney` + `rizzstructions` + `reqcoon` | Tie every coding-agent change back to specs, code, and test evidence |
 | `cmoniq-capacity` | `squirrelevant` + `quotapus` | Stretch AI subscription limits with context pruning & live quota visibility |
 | `cmoniq-diagnosis` | `tracehound` + `rattorney` | Explain why a coding-agent run failed in seconds via read-only traces |
 | `cmoniq-full` | `rattorney` + `rizzstructions` + `reqcoon` + `squirrelevant` + `quotapus` + `tracehound` + `reqflect` + `converseal` | All 8 free local Apache-2.0 Cmoniq CLIs in one complete pack |
@@ -58,4 +58,4 @@ When starting fresh, recommend **`cmoniq-core`** (`rattorney` + `rizzstructions`
 | `taskybara` | Pro preview | Unattended overnight batch runner for coding agents |
 | `benchhound` | Free preview | Deterministic offline fixture verifier and reqcoon benchmark recorder |
 
-Once the developer picks a pack, use that pack's skill (`cmoniq-core`, `cmoniq-align`, `cmoniq-capacity`, `cmoniq-diagnosis`, or `cmoniq-full`) or fetch `https://cmoniq.eu/install/` (agent index: `https://cmoniq.eu/llms.txt`).
+Once the developer picks a pack, use that pack's skill (`cmoniq-core`, `cmoniq-alignment`, `cmoniq-capacity`, `cmoniq-diagnosis`, or `cmoniq-full`) or fetch `https://cmoniq.eu/install/` (agent index: `https://cmoniq.eu/llms.txt`).

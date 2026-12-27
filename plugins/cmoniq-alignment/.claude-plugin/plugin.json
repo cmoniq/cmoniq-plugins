@@ -1,5 +1,5 @@
 {
-  "name": "cmoniq-align",
+  "name": "cmoniq-alignment",
   "version": "0.1.0",
   "description": "Tie every coding-agent change back to written specs, code, and test evidence (rattorney + rizzstructions + reqcoon).",
   "icon": "./assets/icon.png",
@@ -25,11 +25,10 @@
     "rattorney",
     "rizzstructions",
     "reqcoon",
-    "mcp",
+    "skills",
     "requirements",
     "traceability",
     "spec-driven-development"
   ],
-  "commands": [],
-  "mcpServers": "./mcp_config.json"
+  "commands": []
 }

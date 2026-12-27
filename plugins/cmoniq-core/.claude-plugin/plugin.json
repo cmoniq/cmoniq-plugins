@@ -24,11 +24,10 @@
     "codex",
     "rattorney",
     "rizzstructions",
-    "mcp",
+    "skills",
     "request-contracts",
     "agent-rules",
     "starter-pack"
   ],
-  "commands": [],
-  "mcpServers": "./mcp_config.json"
+  "commands": []
 }

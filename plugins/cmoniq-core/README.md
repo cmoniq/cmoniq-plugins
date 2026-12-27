@@ -30,27 +30,23 @@ npx skills add cmoniq/cmoniq-plugins --skill cmoniq-core
 - **`rattorney`** (`@cmoniq/cmoniq-rattorney`): Request contracts, tasks, memories, and worktree landing
 - **`rizzstructions`** (`@cmoniq/cmoniq-rizzstructions`): Just-in-time agent instructions, playbooks, and craft domains
 
-## Bundled Local Stdio MCP Servers (`mcp_config.json`)
+## Zero Bundled MCP Overhead (Guided Additive Setup)
 
-Requires **Node.js >= 22**. Only the MCP servers belonging to this pack are loaded:
-
-| Server | Command | Role |
-| :--- | :--- | :--- |
-| `rattorney` | `npx -y @cmoniq/cmoniq-rattorney mcp` | Request contracts, tasks, memories, and worktree landing |
-| `rizzstructions` | `npx -y @cmoniq/cmoniq-rizzstructions mcp` | Just-in-time agent instructions, playbooks, and craft domains |
+This pack intentionally ships **0 bundled MCP servers**.
+After installing, invoke the `cmoniq-core` skill so your agent runs the real additive CLI setup (`npm install -g` -> `init --yes` -> `doctor --json`) and optionally wires canonical MCP entries once via `rattorney ide mcp plan` / `wire` — avoiding passive unhooked tools before `init` and duplicate MCP servers afterward.
 
 ## Which Cmoniq pack do I need?
 
-Every pack is free, local, `Apache-2.0`, and maps 1-to-1 to `https://cmoniq.eu/#setup`. Start with `cmoniq-core` unless you already know the exact problem you want to solve (`/plugin marketplace add cmoniq/cmoniq-plugins`):
+Every pack is free, local, `Apache-2.0`, ships **0 bundled MCP servers**, and maps 1-to-1 to `https://cmoniq.eu/#setup`. Start with `cmoniq-core` unless you already know the exact problem you want to solve (`/plugin marketplace add cmoniq/cmoniq-plugins`):
 
-| Pack plugin | Best for | Included CLIs | Bundled MCP servers |
-| :--- | :--- | :--- | :--- |
-| **`cmoniq-core` (this pack)** | Start here: keep your coding agent on task with request contracts & paced rules | `rattorney`, `rizzstructions` | 2 MCP (`rattorney`, `rizzstructions`) |
-| `cmoniq-align` | Tie every coding-agent change back to specs, code, and test evidence | `rattorney`, `rizzstructions`, `reqcoon` | 3 MCP (`rattorney`, `rizzstructions`, `reqcoon`) |
-| `cmoniq-capacity` | Stretch AI subscription limits with context pruning & live quota visibility | `squirrelevant`, `quotapus` | 0 MCP (skills only) |
-| `cmoniq-diagnosis` | Explain why a coding-agent run failed in seconds via read-only traces | `tracehound`, `rattorney` | 1 MCP (`rattorney`) |
-| `cmoniq-full` | All 8 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal` | 3 MCP (`rattorney`, `rizzstructions`, `reqcoon`) |
-| `cmoniq-discover` | Not sure yet? Read-only chooser that picks the smallest Cmoniq pack | Read-only chooser | 0 MCP (skills only) |
+| Pack plugin | Best for | Included CLIs |
+| :--- | :--- | :--- |
+| **`cmoniq-core` (this pack)** | Start here: keep your coding agent on task with request contracts & paced rules | `rattorney`, `rizzstructions` |
+| `cmoniq-alignment` | Tie every coding-agent change back to specs, code, and test evidence | `rattorney`, `rizzstructions`, `reqcoon` |
+| `cmoniq-capacity` | Stretch AI subscription limits with context pruning & live quota visibility | `squirrelevant`, `quotapus` |
+| `cmoniq-diagnosis` | Explain why a coding-agent run failed in seconds via read-only traces | `tracehound`, `rattorney` |
+| `cmoniq-full` | All 8 free local Apache-2.0 Cmoniq CLIs in one complete pack | `rattorney`, `rizzstructions`, `reqcoon`, `squirrelevant`, `quotapus`, `tracehound`, `reqflect`, `converseal` |
+| `cmoniq-discover` | Not sure yet? Read-only chooser that picks the smallest Cmoniq pack | Read-only chooser |
 
 ## Honest Limits & Privacy
 
